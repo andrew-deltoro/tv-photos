@@ -1,4 +1,4 @@
-﻿// scripts/make-manifest.mjs
+// scripts/make-manifest.mjs
 //
 // Rebuilds photos.json (touch to trigger a manifest run) at the repo root from the images in photos/.
 // Entries use absolute raw.githubusercontent.com URLs so the TV can load
@@ -34,7 +34,7 @@ const files = [...uploads, ...seeds];
 function titleFor(file) {
   const base = file
     .replace(EXTS, '')
-    .replace(/^(IMG-)?\d{8}-\d{6}-?/, '')   // Shortcut timestamp
+    .replace(/^(IMG-)?\d{8}-\d{6}(?:-\d+)?-?/, '')   // Shortcut timestamp + iOS duplicate suffix
     .replace(/^\d{2}-/, '')          // starter numeric prefix
     .replace(/[-_]+/g, ' ')
     .trim();
