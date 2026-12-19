@@ -1,0 +1,12 @@
+# build output
+dist/
+*.wgt
+
+# local tooling
+node_modules/
+.tmp*/
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

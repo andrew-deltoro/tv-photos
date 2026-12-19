@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#000000">
+  <title>TV Photos</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="stage" class="stage">
+    <div class="slide" data-layer="0">
+      <div class="ambient"></div>
+      <div class="frame"></div>
+    </div>
+    <div class="slide" data-layer="1">
+      <div class="ambient"></div>
+      <div class="frame"></div>
+    </div>
+    <div class="vignette"></div>
+  </div>
+
+  <div id="boot" class="boot">
+    <div class="boot-inner">
+      <div class="boot-title">TV Photos</div>
+      <div id="boot-msg" class="boot-msg">Loading photos&hellip;</div>
+    </div>
+  </div>
+
+  <div id="hud" class="hud" aria-live="polite">
+    <div id="hud-main" class="hud-main"></div>
+    <div id="hud-sub" class="hud-sub"></div>
+  </div>
+
+  <script src="js/core.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

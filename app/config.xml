@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  TV Photos - standalone Samsung TV (Tizen web app) slideshow.
+  Package TvPhotos1, UI app TvPhotos1.TvPhotos.
+  Public-level privileges only, so it installs with the free public
+  (distributor) certificate after signing.
+-->
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets"
+        id="http://tv-photos.local/app" version="1.0.0" viewmodes="maximized">
+    <tizen:application id="TvPhotos1.TvPhotos" package="TvPhotos1" required_version="3.0"/>
+    <author>Andre</author>
+    <name>TV Photos</name>
+    <description>Full-screen slideshow of the photos collected in andrew-deltoro/tv-photos.</description>
+    <content src="index.html"/>
+    <icon src="icon.png"/>
+
+    <feature name="http://tizen.org/feature/screen.size.all"/>
+    <!-- Reads photos.json and images from raw.githubusercontent.com. No CSP or
+         allow-navigation, so the app stays in WARP mode. -->
+    <access origin="*" subdomains="true"/>
+
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <!-- Media keys and the Info key on the remote (tv.inputdevice). -->
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+
+    <tizen:profile name="tv-samsung"/>
+    <tizen:setting screen-orientation="landscape" context-menu="disable" background-support="disable"
+                   encryption="disable" install-location="auto" hwkey-event="enable"/>
+</widget>

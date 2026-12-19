@@ -1,0 +1,166 @@
+/* TV Photos - full-bleed slideshow styles. Only opacity and transform are
+   animated; nothing else should be repainting while a photo is on screen. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: default;
+}
+
+body.idle { cursor: none; }
+
+.stage {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+.slide {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  opacity: 0;
+  transition-property: opacity;
+  transition-timing-function: ease;
+  transition-duration: 1400ms;
+  will-change: opacity;
+}
+.slide.instant { transition: none !important; }
+.slide.show { opacity: 1; }
+
+/* Blurred, cover-cropped copy behind portrait/square photos so the sides of
+   the TV are never flat black. */
+.ambient {
+  position: absolute;
+  left: -4%;
+  top: -4%;
+  width: 108%;
+  height: 108%;
+  display: none;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  -webkit-filter: blur(34px) brightness(0.45) saturate(1.15);
+  filter: blur(34px) brightness(0.45) saturate(1.15);
+  -webkit-transform: scale(1.08);
+  transform: scale(1.08);
+}
+
+.frame {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  -webkit-transform-origin: center center;
+  transform-origin: center center;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  will-change: transform;
+}
+
+.vignette {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.34) 100%);
+}
+
+/* Boot / error screen */
+.boot {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  background: #000;
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+.boot.hide { opacity: 0; pointer-events: none; }
+.boot-inner { text-align: center; padding: 0 40px; }
+.boot-title {
+  font-size: 44px;
+  font-weight: 300;
+  letter-spacing: 0.34em;
+  text-indent: 0.34em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.92);
+}
+.boot-msg {
+  margin-top: 22px;
+  font-size: 20px;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.58);
+}
+.boot.error .boot-msg { color: rgba(255, 186, 170, 0.9); }
+
+/* Remote-control HUD: hidden until a key is pressed, fades out by itself. */
+.hud {
+  position: fixed;
+  left: 56px;
+  bottom: 48px;
+  z-index: 30;
+  max-width: 72%;
+  padding: 18px 26px 16px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.55);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+  opacity: 0;
+  -webkit-transform: translateY(8px);
+  transform: translateY(8px);
+  transition: opacity 0.3s ease, -webkit-transform 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+.hud.show { opacity: 1; -webkit-transform: translateY(0); transform: translateY(0); }
+.hud-main {
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+.hud-sub {
+  margin-top: 6px;
+  font-size: 15px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+.hud-main:empty { display: none; }
+.hud-sub:empty { display: none; }
