@@ -15,7 +15,7 @@ test('normalizes the repo manifest', () => {
   assert.ok(items.length >= 12, 'expected at least the starter photos');
   assert.equal(new Set(items.map((it) => it.key)).size, items.length, 'keys must be unique');
   for (const it of items) {
-    assert.match(it.url, /^https:\/\/raw\.githubusercontent\.com\/andrew-deltoro\/tv-photos\/main\/photos\//);
+    assert.match(it.url, /^https:\/\/raw\.githubusercontent\.com\/andrew-deltoro\/tv-photos\/main\/photos(?:-tv)?\//);
     assert.match(it.url, /\.(jpe?g|png|webp|avif|gif|bmp)$/i);
     assert.equal(it.key, it.url);
   }

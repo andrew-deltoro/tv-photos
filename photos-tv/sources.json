@@ -1,0 +1,1191 @@
+{
+  "version": 1,
+  "width": 1920,
+  "height": 1080,
+  "coverMinAspect": 1.5,
+  "sources": {
+    "01-banff-moraine-lake.jpg": {
+      "sha256": "c203e5e5af34c97747197db88205d3e033c2fd5d7dfc54bbfd062d76a5d5738d",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "02-lysekil-forest.jpg": {
+      "sha256": "97a9cb553d8d1dffbdec82d94a1aa53cb07281f02062fe7867f916728a14d0a6",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "03-twelve-apostles.jpg": {
+      "sha256": "577d3d840a2f68ec32357233618961987bb70dfa14a43109336d89e5244294a5",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "04-lofoten-aurora.jpg": {
+      "sha256": "2809dde4eaab440f664fa10afd3f1e6c853ac39352e7e5ded47c1086acafa466",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "05-palouse-hills.jpg": {
+      "sha256": "61ff26e536f154ff8ed12ebb23547aa953864cf8b48419102f4c702fa7c51b27",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "06-cradle-mountain.jpg": {
+      "sha256": "ed37addce846fd36b8c927e92ffb3c80056db91cb490bfe4ccb4f9bf27f00dc5",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "07-western-alps.jpg": {
+      "sha256": "4efaadc776f6034a5abfe382ff63ec20acdb63f2f39f77d1c81e41a6bfd0364f",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "08-hakkoda-autumn.jpg": {
+      "sha256": "0301e41951a7167050aa2db7b1e26ed7ffe3ba4941f48e2c7e348ff7100e5ec4",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "09-black-forest-falls.jpg": {
+      "sha256": "0f4e87e991f3daf8b09df185f26c0cb5c2c7a16ea4fff1e12f77abb764822bf5",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "10-atacama-desert.jpg": {
+      "sha256": "c689cfeb225cb62c4f5ac98001c99c86a10cc90b6cd61034a8abdccfc61db670",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "11-matterhorn-sunset.jpg": {
+      "sha256": "2bbef29df10cf9bb7e859e475fb6d65facecaaa492d140960a70b2f2288eb011",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "12-blue-mountains.jpg": {
+      "sha256": "12bc41fe4d40e67477f50a6860a70021e80e48127794d113afa06749503cbc4f",
+      "v": 1,
+      "source": [
+        1920,
+        1080
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "cover"
+    },
+    "IMG-20261120-181440.jpg": {
+      "sha256": "02b259d1cbfd2095d1628a233d8af0ea0dab166165e92fe9d0e5d6ecd987202d",
+      "v": 1,
+      "source": [
+        3840,
+        5120
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261120-182450.jpg": {
+      "sha256": "e143d4ded8ecc9d613565c145338f983357bf3187bf01943163aaff7e8da51b1",
+      "v": 1,
+      "source": [
+        3840,
+        2880
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261120-182513.jpg": {
+      "sha256": "92c4eeb76d9dcdcf528661071dc9db3319cba09b00f25981b70cc80c246dae78",
+      "v": 1,
+      "source": [
+        3840,
+        2880
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261120-182529.jpg": {
+      "sha256": "ede8d959cda8512c0156369ea1c44adf933a8361a0f4291c3a84a03c8f2d0468",
+      "v": 1,
+      "source": [
+        3840,
+        2880
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261120-182535.jpg": {
+      "sha256": "3841873671a3bbebd481fb38f7b49e404ecf50049e3632dcd8f4a6a80637bc88",
+      "v": 1,
+      "source": [
+        3840,
+        5120
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-135448.jpg": {
+      "sha256": "b0904ec0a9bfa2b71f04134362202334fccefbc6d5684a2e0d9cc8d0cdc5f2ea",
+      "v": 1,
+      "source": [
+        3840,
+        5120
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-140215-0.jpg": {
+      "sha256": "f3297302f844e9e800350bd1810d38645359e393dfc0bb112963cd838edf14cf",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-140221-0.jpg": {
+      "sha256": "3f60872f3f2601d4b540fc800008d7fa84db32c3228f39cd812402fff0c4b5a9",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-140237-0.jpg": {
+      "sha256": "bb0aec7938e3276fafac8976f3334b7a413e8ff693be603b47e4c555d0b3b83f",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-140243-0.jpg": {
+      "sha256": "23548d1653fc538259456647f7a2ff3acd6d50e2c00d49785d69cd7250d776a8",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-140250-0.jpg": {
+      "sha256": "255f91fe2017a7ea46a6faa616a21cf5ea86c8e23f9a1c0b1c2ee42f6545661b",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-140256-0.jpg": {
+      "sha256": "1f83b7caf0fa8715763a1f973305f79010442566fc65e39bf75ff3c5c4b9d238",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-140301-0.jpg": {
+      "sha256": "6ab0f6c7b0a60086118bdd6ce56b61959a6cf6df63869e1f69a3d4bb24f981be",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-140307-0.jpg": {
+      "sha256": "e578e4ce5399497c115a7f958c0e7c4f2c8a3f10b730503d45a10fbadc9060f1",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180843-904838.jpg": {
+      "sha256": "13c552557e5a03358a3faee80a232b0aafce78ca8af7e0f51a27ed97989a720c",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180847-148166.jpg": {
+      "sha256": "86e297dcbf9c0977ddd055bcac9fd4fab1fc88bf24b697ac54a50b23e9f97903",
+      "v": 1,
+      "source": [
+        217,
+        232
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180849-613435.jpg": {
+      "sha256": "c2a9711902b09ed4e3748a32f68632efb90806bc45b40cd3b0c4bd0b5e099d99",
+      "v": 1,
+      "source": [
+        320,
+        320
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180851-183198.jpg": {
+      "sha256": "4132e9a566c27a2204dce500f61abeb9d1051cec5dea9ad6b7407ec1d4d75e49",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180854-415941.jpg": {
+      "sha256": "38d00a66b082e39df24124958b93184d227d432b3d204e8fb629171a88359e63",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180857-398797.jpg": {
+      "sha256": "e32e19dcedbec42e803a4c1bf33d9ced75185cd8adc00883de5d9663fc3e433d",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180903-117937.jpg": {
+      "sha256": "7c43885b98823f81fcfecddc0e22b2e3fc6d3951d70c8e1d447acd6ece77f19a",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180906-766673.jpg": {
+      "sha256": "8b91d4f3c075ef7b299bc71b94ac0937c520a76c636cfb0c8a394852a57a0d64",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180909-787394.jpg": {
+      "sha256": "3380c77778cefac4342d4f0a3e756ad0318e7647cc5a1c977b60f48aacf38966",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180912-164511.jpg": {
+      "sha256": "562de8c2a6abd48176633afcead3d9785ca3e3dfd799bf06a35a6661a108ee9f",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180914-205935.jpg": {
+      "sha256": "a30b96b6e4506cf89c371b1539bb0c36aebca6a89dd279a09d15d0a0edfe46e1",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261121-180918-397092.jpg": {
+      "sha256": "a6206e0171679838f118a2d66fead39fc573612e22aafad36f3aaa35f1a569b1",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261122-193534-0.jpg": {
+      "sha256": "258c56db56403d60ae4f6e7ba48529136c4cb06779d5f9c1adf6f9190b97f468",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261122-193540-0.jpg": {
+      "sha256": "3064733eae72f5c7eaf6cb6ca99bf68fa82a5cc6a58cf611e3dc16482ca56e6e",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261122-193546-0.jpg": {
+      "sha256": "374e409fcdcf59bcf1d59abfac59cd7505e4fea5ae908bca77098e39647e9ccc",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261122-193552-0.jpg": {
+      "sha256": "ef65b03286083415c910685c868ecd4791aeff21f455e2e6e57f0291eca9892c",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261122-193558-0.jpg": {
+      "sha256": "345e82908c6057680a4e63e3d5b21d6be1b49686f505bad6dcf6df6a2bea8c2a",
+      "v": 1,
+      "source": [
+        1920,
+        2556
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261122-193606-0.jpg": {
+      "sha256": "f424769b8ce6380b9dfca6660c55c19bafdbde9fbc1c065e04d5a7712567bda1",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261122-193612-0.jpg": {
+      "sha256": "ffce0cf814a9f7676b7e3da9111ab33370344f5beaab8537235ce0a0ac1f4da6",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261122-193618-0.jpg": {
+      "sha256": "8ca4073fcbf24dda9e26deb1526a0bee72964ec24f73b808136f5095971955de",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261122-193631-0.jpg": {
+      "sha256": "8d38db3e4eb04057ea5508037e5cf1beb10ccad3b938ff4f9a9115f4f1bbd43e",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-084911-0.jpg": {
+      "sha256": "5272b875c8c924f044f8a480f994170a478b9d09be004ea1091e9523425eddaf",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-084925-0.jpg": {
+      "sha256": "1817405b6000ca76ed916ff830d586c6cd7865e4285dab8ff9ca69b57de79ac6",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-084932-0.jpg": {
+      "sha256": "3b3609c0eb263a4f5f098b34d96cc19bf00e0d2535fe7e8c8bb9a804ea0b17e8",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-084939-0.jpg": {
+      "sha256": "daf73d20ca673e0d5b5d6d9f68fb383fbb27f2cad90dec28d22d85d603fe13a8",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-084944-0.jpg": {
+      "sha256": "04de2d248e74c7ad41780b2e48f38a765780cc7e99a006a9739ec3d0b33f2906",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-084950-0.jpg": {
+      "sha256": "9babeec77ab4e0c076628ec8993ded3e90f877dee5125ab3217d7edf93a89b44",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-084956-0.jpg": {
+      "sha256": "fc682656b27e07eaad976fdc3bcdaa35aa507a6a2707754c0affbd5721672415",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-085001-0.jpg": {
+      "sha256": "fdd515b62ef2509170ce0562bc216d96f32cb72cfd1abfc940ddc7ec0d844f2f",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-085006-0.jpg": {
+      "sha256": "cd91de54c15ad054962998aa52cc479c46d04f43cb61a7462497bca6c5a1b6d4",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-085111-0.jpg": {
+      "sha256": "dfe56ba7014166bb2bea5cbd867fe7d653e40156ff95554004760168d53046ca",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-085118-0.jpg": {
+      "sha256": "b7928fc742d16e5fdabe430408ea43db2a56522278c0bda927413b9261e88e82",
+      "v": 1,
+      "source": [
+        1920,
+        2881
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-085124-0.jpg": {
+      "sha256": "eefa66233492228e406da7f2aed80144a8c28ab421c0bbf44ae4dc7d91547b01",
+      "v": 1,
+      "source": [
+        1920,
+        2881
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-085130-0.jpg": {
+      "sha256": "c647210d1a2746b8ac094751370aed944e87a77471ee9d9c01b636d7e1f6a66e",
+      "v": 1,
+      "source": [
+        1920,
+        2881
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-085135-0.jpg": {
+      "sha256": "2895b1ebb3242596cf0417285941a343b9546e19e1f202f4b8f97c2361dcbb22",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-085140-0.jpg": {
+      "sha256": "5e2147632321a331af605fbb3a5ab1ce49ae28e2cf27ed12578ee856ecd9c939",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261128-171536-0.jpg": {
+      "sha256": "fa7096547321e3fb456bf0867b97b8229b7e7d9673ba77f9f9954047332766b9",
+      "v": 1,
+      "source": [
+        1920,
+        1920
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204501-0.jpg": {
+      "sha256": "8834e8945529df99015e904e4edf8a03b73ec9b98729ef1e29ea6fe81004b7cc",
+      "v": 1,
+      "source": [
+        1920,
+        1759
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204508-0.jpg": {
+      "sha256": "fa7096547321e3fb456bf0867b97b8229b7e7d9673ba77f9f9954047332766b9",
+      "v": 1,
+      "source": [
+        1920,
+        1920
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204514-0.jpg": {
+      "sha256": "5272b875c8c924f044f8a480f994170a478b9d09be004ea1091e9523425eddaf",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204520-0.jpg": {
+      "sha256": "3b3609c0eb263a4f5f098b34d96cc19bf00e0d2535fe7e8c8bb9a804ea0b17e8",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204526-0.jpg": {
+      "sha256": "c6ab25bee3899c00f02cc0c75ad5501183fd8a9856179b6be313160a4bd46a83",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204532-0.jpg": {
+      "sha256": "bcf570faac125cec58d43b855851d1b848102716314e3e5c07ffe29d4baf2e5d",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204546-0.jpg": {
+      "sha256": "c1e32a7751f727dafab06dd94885f413e43ff339404d376a3f4d43436b26ec0d",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204555-0.jpg": {
+      "sha256": "daf73d20ca673e0d5b5d6d9f68fb383fbb27f2cad90dec28d22d85d603fe13a8",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204601-0.jpg": {
+      "sha256": "1f2a9ae985b7e6319fff4c4c150dd43de033756814b3f693aad6c211b0415b5f",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204727-0.jpg": {
+      "sha256": "86c2e341221a61b7e5a451887ed407f0be2733c8f78ec0ce71f265d25984d51c",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204737-0.jpg": {
+      "sha256": "780d53c1dea18006e34e31180c6f64424be7e5dd8aa8a1d93d620b7c032240e7",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204744-0.jpg": {
+      "sha256": "efe45045b87d5f07c73e060edff133b67208d3bc76fc13a53bc7ea512c801551",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204749-0.jpg": {
+      "sha256": "857ce1294ff69fe254485c9f97b999a7b9960684ea398869ad0cc46ac2d1ef6e",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204800-0.jpg": {
+      "sha256": "279fd501f46a62e24d2f497a2a4ac1c3d74a211613640c07a7b041e157efee04",
+      "v": 1,
+      "source": [
+        1920,
+        1442
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204818-0.jpg": {
+      "sha256": "df57124b99e0d389c607e6a8ec77e0b3e574baabacebd7fad12b1009c0ca7f16",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204828-0.jpg": {
+      "sha256": "12cd76ea302f45e2b3e31e24246360d01e61a06498c71afd41b5239d8d9a717b",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204835-0.jpg": {
+      "sha256": "caf0b4177d7e3154e0c74e7e0c20f21e68f512bb014d1b4161ee6fb63e518230",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204841-0.jpg": {
+      "sha256": "06e645e32bee1cb2a253571c2bc9eb0640cc5b42e6d0a9e1fcdfe2a0e389c9fc",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261204-204847-0.jpg": {
+      "sha256": "6bcebc074dc0bac9650bda9f3a294158b760d5d62a28cd5ce189404b982f96b3",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261222-115322-0.jpg": {
+      "sha256": "546cbcba4f7d3f2eb0741b5294531cd584cf181adffda102c7c61e9d57b7766f",
+      "v": 1,
+      "source": [
+        1920,
+        1442
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261222-115330-0.jpg": {
+      "sha256": "48d19d56c40d56da2817d6ad4e44dcce2bc839265b3e8cab0eb15a10f8470d42",
+      "v": 1,
+      "source": [
+        1920,
+        2110
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261222-115339-0.jpg": {
+      "sha256": "30b546551f6d89936714eb6728034c0993493339101af0471157719b0d899b5a",
+      "v": 1,
+      "source": [
+        1920,
+        1352
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261222-115345-0.jpg": {
+      "sha256": "6671df774caf03fd4d858d19abcfa27a8a0a3dbe111b0c8191ea97520ea16226",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261222-115351-0.jpg": {
+      "sha256": "ff0a78e0d5823142802e332d73d75ba2c383e17fee1575dde22fbbf422e67a21",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261222-115356-0.jpg": {
+      "sha256": "f6d1de7ce61613f794370d3122e795ce029b909f8f7c582b0218a19830ad957d",
+      "v": 1,
+      "source": [
+        1920,
+        1440
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261222-115402-0.jpg": {
+      "sha256": "d11ebd69ce28215b5aa808215ac34e9bf35d3f9a07464b5653dd28ef5c494484",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261222-115408-0.jpg": {
+      "sha256": "f9cc2f5b40cfab93bdb93413512d2d872ff69c2e57526f83dcdacad39c5c47a5",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    },
+    "IMG-20261222-115414-0.jpg": {
+      "sha256": "5a0e4db8f640eb798858e15ea5156668203496aebc7c359f508f711335cd6aec",
+      "v": 1,
+      "source": [
+        1920,
+        2560
+      ],
+      "output": [
+        1920,
+        1080
+      ],
+      "mode": "pad"
+    }
+  }
+}

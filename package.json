@@ -8,9 +8,13 @@
     "start": "node scripts/serve.mjs",
     "build": "node scripts/build-wgt.mjs",
     "test": "node tests/run.mjs",
-    "manifest": "node scripts/make-manifest.mjs"
+    "manifest": "node scripts/make-manifest.mjs",
+    "photos": "node scripts/build-tv-photos.mjs && node scripts/make-manifest.mjs"
   },
   "engines": {
     "node": ">=18"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
   }
 }

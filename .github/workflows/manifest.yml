@@ -1,15 +1,20 @@
 name: manifest
 
-# Rebuilds photos.json whenever a photo lands in photos/.
-# This is what makes phone uploads hands-off: the Shortcut PUTs the image,
-# this Action regenerates the manifest, the TV picks it up on next launch.
+# Rebuilds the 16:9 TV copies in photos-tv/ and photos.json whenever photos
+# land in photos/. This is what makes phone uploads hands-off: the Shortcut
+# pushes the image, this Action makes the TV version and regenerates the
+# manifest, and the TV picks it up on its next refresh.
 
 on:
   push:
     branches: [main]
     paths:
       - 'photos/**'
+      - 'scripts/build-tv-photos.mjs'
       - 'scripts/make-manifest.mjs'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/manifest.yml'
   workflow_dispatch:
 
 permissions:
@@ -27,15 +32,13 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
+          cache: npm
 
-      - name: Rebuild manifest
-        env:
-          REPO_SLUG: ${{ github.repository }}
-          REPO_BRANCH: ${{ github.ref_name }}
-        run: node scripts/make-manifest.mjs
+      - name: Install image tooling
+        run: npm ci --no-audit --no-fund
 
-      - name: Commit if changed
+      - name: Rebuild TV versions and manifest
         env:
           REPO_SLUG: ${{ github.repository }}
           REPO_BRANCH: ${{ github.ref_name }}
@@ -44,24 +47,24 @@ jobs:
           git config user.email "photos-bot@users.noreply.github.com"
 
           # Bulk uploads fire several of these runs at once, so two jobs can
-          # both regenerate photos.json and one loses the push. Rebasing that
-          # commit produces a real conflict, so instead: sync to the latest
-          # remote state, regenerate from *those* files, then push. Each
-          # attempt starts clean, which makes a conflict impossible.
+          # both regenerate photos-tv/ + photos.json and one loses the push.
+          # Instead: sync to the latest remote state, regenerate from *those*
+          # files, then push. Each attempt starts clean, which makes a conflict
+          # impossible. Unchanged photos are skipped using photos-tv/sources.json.
           for attempt in 1 2 3 4 5; do
-            git rebase --abort 2>/dev/null || true
             git fetch --quiet origin main
             git reset --hard --quiet origin/main
 
+            node scripts/build-tv-photos.mjs
             node scripts/make-manifest.mjs
 
-            if git diff --quiet -- photos.json; then
+            if [ -z "$(git status --porcelain -- photos.json photos-tv)" ]; then
               echo "no change"
               exit 0
             fi
 
-            git add photos.json
-            git commit -m "photos: rebuild manifest" --quiet
+            git add photos.json photos-tv
+            git commit -m "photos: rebuild TV versions and manifest" --quiet
             if git push origin HEAD:main; then
               echo "pushed on attempt $attempt"
               exit 0
