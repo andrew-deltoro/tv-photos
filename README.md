@@ -34,10 +34,14 @@ phone Shortcut ──GitHub Contents API──▶ photos/IMG-YYYYMMDD-HHMMSS[-0]
 | `scripts/build-tv-photos.mjs` | Builds `photos-tv/` from `photos/` with `sharp` (incremental, strips EXIF, auto-orients) |
 | `scripts/make-manifest.mjs` | Rebuilds `photos.json` from `photos/` + `photos-tv/` |
 | `.github/workflows/manifest.yml` | GitHub Action that runs both builders on every photo push |
-| `app/` | TV Photos app source (Samsung Tizen web app: `config.xml`, `index.html`, `js/`, `css/`, icon) |
-| `scripts/build-wgt.mjs` | Packs `app/` into `dist/tv-photos-<version>.wgt` (unsigned) |
+| `data/picks.json`, `data/recipes.json` | Daily-refreshed idea feeds for the K & A launcher's right-hand "What to watch" / "What to make" card |
+| `scripts/build-ideas.mjs` | Generates those feeds from keyless public APIs + a curated vegan list |
+| `.github/workflows/ideas.yml` | Daily scheduled Action that refreshes the idea feeds |
+| `app/` | TV Photos standalone app source (Samsung Tizen web app: `config.xml`, `index.html`, `js/`, `css/`, icon) |
+| `launcher/` | K & A Glass Home launcher runtime files recovered from the `launcher-v19` release, with `js/extras.js` pointed at the new idea feeds and version bumped to 1.19.0 |
+| `scripts/build-wgt.mjs` | Packs `app/` or `launcher/` into an unsigned `.wgt` in `dist/` |
 | `scripts/serve.mjs` | Zero-dependency local preview server for a desktop browser |
-| `tests/` | Unit tests, a fake-browser integration harness, and image-pipeline tests |
+| `tests/` | Unit tests, a fake-browser integration harness, image-pipeline tests, and idea-feed tests |
 
 ---
 
@@ -135,6 +139,31 @@ phone Shortcut ──GitHub Contents API──▶ photos/IMG-YYYYMMDD-HHMMSS[-0]
   10 minutes. So a new photo normally appears within about 5–10 minutes without
   touching the TV.
 
+### 4. Idea feeds — daily `picks.json` + `recipes.json`
+
+The K & A launcher's right-hand card reads two small JSON files (it interleaves
+them and advances with each background photo, refreshing every 30 minutes).
+They are regenerated off the TV so the TV only ever holds a few KB of JSON and
+one reused poster `<img>`:
+
+- `data/picks.json` — "What to watch": 12 well-rated, still-running TV shows
+  from the keyless [TVmaze](https://www.tvmaze.com/api) API + 12 movies from
+  Apple's keyless top-movies RSS feed, interleaved. Posters come from TVmaze /
+  Apple.
+- `data/recipes.json` — "What to make": vegan recipes from TheMealDB's `Vegan`
+  category (with photos) plus a curated list of plant-based ideas, shuffled
+  into a 24-item rotation.
+- Both are shuffled with a date-based seed: a daily run produces a fresh
+  order/subset; re-running the same day is deterministic and produces no diff.
+- `.github/workflows/ideas.yml` runs daily at 11:17 UTC (and on manual
+  `workflow_dispatch`), calls `node scripts/build-ideas.mjs`, and commits
+  `data/picks.json` + `data/recipes.json` as `ideas-bot` when changed. No API
+  keys or secrets are needed; if an API is unreachable the generator falls back
+  to curated/static items so the card keeps working.
+- The launcher's `js/extras.js` now fetches the raw GitHub URLs for these
+  files, falling back to the old `deltoro.dev/data/…` copies if GitHub is
+  unreachable.
+
 ---
 
 ## TV Photos app
@@ -203,47 +232,72 @@ Defaults live in `app/js/config.js`; intervals are clamped to sensible ranges
 ### Photo pipeline and tests
 
 ```powershell
-npm install     # installs sharp (devDependency), needed for the photo pipeline/tests
-npm run photos  # rebuild photos-tv/ + photos.json locally (incremental)
-npm test        # 20 tests
+npm install      # installs sharp (devDependency), needed for the photo pipeline/tests
+npm run photos   # rebuild photos-tv/ + photos.json locally (incremental)
+npm run ideas    # refresh data/picks.json + data/recipes.json locally
+npm test         # 29 tests
 ```
 
-20 tests: manifest normalization/URL safety, manifest diffing, shuffle,
+29 tests: manifest normalization/URL safety, manifest diffing, shuffle,
 config parsing, title handling, a fake-browser harness that runs the real
 `app/js/*.js` (boot, auto-advance, remote keys, pause/resume, HUD, new-photo
 queueing, broken-image skipping, offline retry/recovery, cached manifest
-startup, shuffle coverage), plus image-pipeline tests (cover/pad output,
-EXIF auto-orient and metadata stripping, incremental skip, orphan cleanup,
-corrupt-file fallback, and manifest TV/original URL selection).
+startup, shuffle coverage), image-pipeline tests (cover/pad output, EXIF
+auto-orient and metadata stripping, incremental skip, orphan cleanup,
+corrupt-file fallback, manifest TV/original URL selection), and idea-feed
+tests (TVmaze/iTunes/TheMealDB shaping, fallbacks, interleaving, deterministic
+shuffles), and a launcher smoke test for `extras.js` (new feed URLs, card
+alternation, reused poster image).
 
 ### Build and install on the TV
 
 ```powershell
-npm run build
-# built dist/tv-photos-1.0.0.wgt (unsigned)
+npm run build           # dist/tv-photos-1.0.0.wgt  (standalone slideshow, 74 KB)
+npm run build:launcher  # dist/KandA-1.19.0.wgt      (K & A launcher with new feeds, ~665 KB)
+npm run build:all       # both
 ```
 
-The build script packs `app/` (version taken from `app/config.xml`) into a
-standard `.wgt` zip. **It is unsigned** — a retail Samsung TV only installs
-packages signed with a Samsung certificate:
+The build script packs `app/` or `launcher/` (version taken from its
+`config.xml`) into a standard `.wgt` zip. **The outputs are unsigned.** There
+are two ways to get them onto the TV:
 
-1. In Tizen Studio, create an author + Samsung distributor certificate profile
-   in Certificate Manager (the free public/distributor certificate is enough;
-   TV Photos only uses public-level privileges: `internet` and
-   `tv.inputdevice`).
-2. Sign the app: either import `app/` as a Tizen web project and use
+**Option A — TizenBrew Installer (the local web portal, easiest if you used it
+before):**
+1. Start TizenBrew Installer Desktop on the PC (the tool whose browser UI lives
+   at `http://localhost:8091/ui/dist/index.html`).
+2. Open that URL, enter the TV's IP (TV: **Settings → General → Network →
+   Network Status → IP Settings**), and connect. Developer mode must be on
+   with this PC's IP set as the Host PC IP.
+3. Choose **Select to install** and pick `dist/KandA-1.19.0.wgt` (updates the
+   existing K & A app in place — same package `GlassHome1`, so it uses no
+   extra app slot) or `dist/tv-photos-1.0.0.wgt` (installs the separate
+   **TV Photos** app, package `TvPhotos1`).
+4. If prompted to sign in to your Samsung account to re-sign for Tizen 7+,
+   follow the prompt. No Tizen Studio installation is needed for this route.
+
+**Option B — Tizen Studio:**
+1. Create an author + Samsung distributor certificate profile in Certificate
+   Manager (public-level privileges are enough: `internet`,
+   `tv.inputdevice`, `application.launch`, `application.info`, `tv.window` for
+   the launcher).
+2. Sign the app: import `app/` (or `launcher/`) as a Tizen web project and use
    **Build Signed Package**, or run the Tizen CLI, e.g.
-   `tizen package -t wgt -s <cert-profile> -- app` (run `tizen package --help`
-   if your CLI version differs).
-3. On the TV, enable Developer mode (Apps → enter `12345` → Developer mode on,
-   reboot), connect with `sdb connect <TV_IP>`, then install:
-   `tizen install -n dist/tv-photos-1.0.0.wgt -t <device-name>`.
-   In Tizen Studio's Device Manager you can instead add the TV's IP with
-   **Remote Device Manager** and use **Run As → Tizen Web Application**.
+   `tizen package -t wgt -s <cert-profile> -- app`.
+3. Connect via `sdb connect <TV_IP>` and install:
+   `tizen install -n dist/<name>.wgt -t <device-name>`, or use Device Manager's
+   **Remote Device Manager** with the TV IP and **Run As → Tizen Web
+   Application**.
 
-`app/` metadata: package `TvPhotos1`, app id `TvPhotos1.TvPhotos`, widget
-version `1.0.0`, content `index.html`. Keep certificates, passwords and
-tokens out of git (`dist/` and `*.wgt` are ignored).
+- `app/` metadata: package `TvPhotos1`, app id `TvPhotos1.TvPhotos`, version
+  `1.0.0`.
+- `launcher/` metadata: package `GlassHome1`, app id `GlassHome1.GlassHome`,
+  version `1.19.0` (recovered from the `launcher-v19` release asset; the
+  unused `service/` runtime and old signatures were left out, keeping the
+  package smaller than the 1.18.0 release).
+- Installing a signed package over an existing one with the same package ID
+  upgrades it in place.
+- Keep certificates, passwords and tokens out of git (`dist/` and `*.wgt` are
+  ignored).
 
 ### Secrets
 

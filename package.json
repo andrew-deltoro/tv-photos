@@ -7,9 +7,12 @@
     "dev": "node scripts/serve.mjs",
     "start": "node scripts/serve.mjs",
     "build": "node scripts/build-wgt.mjs",
+    "build:launcher": "node scripts/build-wgt.mjs launcher KandA",
+    "build:all": "npm run build && npm run build:launcher",
     "test": "node tests/run.mjs",
     "manifest": "node scripts/make-manifest.mjs",
-    "photos": "node scripts/build-tv-photos.mjs && node scripts/make-manifest.mjs"
+    "photos": "node scripts/build-tv-photos.mjs && node scripts/make-manifest.mjs",
+    "ideas": "node scripts/build-ideas.mjs"
   },
   "engines": {
     "node": ">=18"

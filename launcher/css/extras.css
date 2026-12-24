@@ -1,0 +1,197 @@
+﻿/* K&A extras: market ticker + hourly words of wisdom.
+   Rendered as a translucent "glass" card so the text stays legible over
+   bright photos. Pointer-events off so the remote never gets trapped in it.
+   Hidden in ambient (screensaver) mode. */
+
+#extras {
+    position: absolute;
+    left: 78px;
+    top: 178px;
+    width: 420px;
+    box-sizing: border-box;
+    padding: 18px 20px 20px;
+    border-radius: 20px;
+    background: rgba(8, 11, 16, 0.62);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    box-shadow: 0 10px 34px rgba(0, 0, 0, 0.38);
+    -webkit-backdrop-filter: blur(16px) saturate(120%);
+    backdrop-filter: blur(16px) saturate(120%);
+    pointer-events: none;
+    z-index: 3;
+    transition: opacity 0.3s ease;
+}
+
+html.ambient #extras { opacity: 0; }
+
+#extras .ex-head {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.68);
+    margin-bottom: 10px;
+}
+
+#ticker { display: block; }
+
+#ticker .row {
+    display: flex;
+    align-items: baseline;
+    font-size: 17px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.94);
+    white-space: nowrap;
+}
+
+#ticker .row .sym {
+    width: 92px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#ticker .row .px {
+    width: 108px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    color: rgba(255, 255, 255, 0.86);
+}
+
+#ticker .row .ch {
+    width: 82px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-size: 15px;
+}
+
+#ticker .row .up { color: #7ee0a1; }
+#ticker .row .dn { color: #ff9b9b; }
+
+#ticker .ex-note {
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 1.35;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+#wisdom {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    max-width: 380px;
+}
+
+#wisdom .q {
+    font-size: 18px;
+    line-height: 1.42;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+#wisdom .a {
+    margin-top: 7px;
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.58);
+}
+
+/* "What to watch" â€” a second glass card on the right, mirroring #extras. */
+#picks {
+    position: absolute;
+    right: 78px;
+    top: 178px;
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 18px 20px 20px;
+    border-radius: 20px;
+    background: rgba(8, 11, 16, 0.62);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    box-shadow: 0 10px 34px rgba(0, 0, 0, 0.38);
+    -webkit-backdrop-filter: blur(16px) saturate(120%);
+    backdrop-filter: blur(16px) saturate(120%);
+    pointer-events: none;
+    z-index: 3;
+    transition: opacity 0.3s ease;
+}
+
+html.ambient #picks { opacity: 0; }
+
+#picks .pk-head {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.68);
+    margin-bottom: 12px;
+}
+
+#picks .pk-img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    flex: 1 1 auto;
+    min-height: 180px;
+    object-fit: cover;
+    object-position: center 22%;
+    border-radius: 14px;
+    margin-bottom: 14px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+#picks .pk-title {
+    font-size: 26px;
+    line-height: 1.2;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: rgba(255, 255, 255, 0.97);
+}
+
+#picks .pk-why {
+    margin-top: 8px;
+    font-size: 17px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.82);
+    min-height: 48px;
+}
+
+#picks .pk-meta {
+    margin-top: 8px;
+    font-size: 12px;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.50);
+}
+
+#picks .pk-up-head {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.60);
+    margin-bottom: 8px;
+}
+
+#pk-up .pk-up-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+#pk-up .pk-up-title { font-weight: 600; }
+#pk-up .pk-up-date {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.60);
+    font-variant-numeric: tabular-nums;
+}
+

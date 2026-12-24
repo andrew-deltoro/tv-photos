@@ -1,0 +1,54 @@
+name: ideas
+
+# Refreshes data/picks.json (shows + movies) and data/recipes.json (vegan
+# ideas) once a day. The TV only ever downloads these small static JSON files;
+# the APIs are called here, never on the TV, and no API keys are required.
+
+on:
+  schedule:
+    - cron: '17 11 * * *'   # daily, 11:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ideas
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Generate watch + recipe feeds
+        run: node scripts/build-ideas.mjs
+
+      - name: Commit if changed
+        run: |
+          git config user.name "ideas-bot"
+          git config user.email "ideas-bot@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            if [ -z "$(git status --porcelain -- data/picks.json data/recipes.json)" ]; then
+              echo "no change"
+              exit 0
+            fi
+            git add data/picks.json data/recipes.json
+            git commit -m "ideas: refresh picks and recipes" --quiet
+            if git push origin HEAD:main; then
+              echo "pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected, retrying ($attempt)"
+            sleep 5
+            git fetch --quiet origin main
+            git reset --hard --quiet origin/main
+            node scripts/build-ideas.mjs
+          done
+          echo "could not push after 5 attempts" >&2
+          exit 1

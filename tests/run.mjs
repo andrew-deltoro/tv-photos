@@ -2,3 +2,5 @@
 import './core.test.mjs';
 import './app.test.mjs';
 import './photos.test.mjs';
+import './ideas.test.mjs';
+import './launcher.test.mjs';

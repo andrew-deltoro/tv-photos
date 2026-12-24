@@ -10,7 +10,12 @@ import { fileURLToPath } from 'node:url';
 import { deflateRawSync } from 'node:zlib';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const APP_DIR = join(ROOT, 'app');
+// Usage: node scripts/build-wgt.mjs [source-dir] [output-prefix]
+//   default: app -> dist/tv-photos-<version>.wgt
+//   launcher: node scripts/build-wgt.mjs launcher KandA -> dist/KandA-<version>.wgt
+const SOURCE_ARG = process.argv[2] || 'app';
+const NAME_ARG = process.argv[3] || 'tv-photos';
+const APP_DIR = join(ROOT, SOURCE_ARG);
 const DIST_DIR = join(ROOT, 'dist');
 
 function walk(dir) {
@@ -128,8 +133,8 @@ const entries = files.map((full) => ({
 const zip = buildZip(entries);
 
 mkdirSync(DIST_DIR, { recursive: true });
-const out = join(DIST_DIR, `tv-photos-${version}.wgt`);
+const out = join(DIST_DIR, `${NAME_ARG}-${version}.wgt`);
 writeFileSync(out, zip);
 
-console.log(`built ${relative(ROOT, out)} (${(zip.length / 1024).toFixed(1)} KB, unsigned)`);
+console.log(`built ${relative(ROOT, out)} from ${SOURCE_ARG}/ (${(zip.length / 1024).toFixed(1)} KB, unsigned)`);
 for (const e of entries) console.log(`  ${e.name.split(sep).join('/')}  ${e.data.length} bytes`);
