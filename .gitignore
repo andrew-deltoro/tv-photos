@@ -2,9 +2,10 @@
 dist/
 *.wgt
 
-# local tooling
+# local tooling / private notes (e.g. .local/tv-ip.txt)
 node_modules/
 .tmp*/
+.local/
 *.log
 
 # OS / editor noise
