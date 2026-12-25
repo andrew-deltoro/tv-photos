@@ -1,28 +1,6 @@
 {
-  "generatedFor": "2026-12-24",
+  "generatedFor": "2026-12-25",
   "items": [
-    {
-      "title": "The Graham Norton Show",
-      "year": 2007,
-      "kind": "TV series",
-      "cast": "BBC One",
-      "why": "8.1/10 on TVmaze · Comedy · ~55 min",
-      "tags": [
-        "Comedy"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/591/1479677.jpg"
-    },
-    {
-      "title": "Dune: Part Two",
-      "year": 2024,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of revenge against the…",
-      "tags": [
-        "Action & Adventure"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/71/a8/31/71a8312e-a20a-29b2-af70-5cab08908657/aca7621e-74e7-419a-96cd-5aaff99fb0cc_DUNE_PART2_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/300x450bb.png"
-    },
     {
       "title": "Luther",
       "year": 2010,
@@ -36,197 +14,38 @@
       "img": "https://static.tvmaze.com/uploads/images/medium_portrait/179/448007.jpg"
     },
     {
-      "title": "Home Alone 2: Lost In New York",
-      "year": 1992,
+      "title": "The Holdovers",
+      "year": 2023,
       "kind": "Movie",
       "cast": "",
-      "why": "Great news – Kevin McCallister (Macaulay Culkin) is spending the holidays in New York City! Bad news – his parents are spending them in Florida!",
+      "why": "From acclaimed director Alexander Payne, The Holdovers follows a curmudgeonly instructor (Paul Giamatti) at a New England prep school who is forced…",
       "tags": [
         "Comedy"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/da/2d/95/da2d9531-f63a-50e8-7fcc-631c82980fa6/FOX_HOME_ALONE_2_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K36LY000000LP.png/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d5/5a/f7/d55af7e6-6051-5c17-d7ac-e3ed5c1c5215/TheHoldovers_LSR_2000x3000.png/300x450bb.png"
     },
     {
-      "title": "Black Mirror",
-      "year": 2011,
-      "kind": "TV series",
-      "cast": "Netflix",
-      "why": "8.4/10 on TVmaze · Drama / Science-Fiction · ~62 min",
-      "tags": [
-        "Drama",
-        "Science-Fiction"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/564/1411764.jpg"
-    },
-    {
-      "title": "In the Line of Fire",
-      "year": 1993,
-      "kind": "Movie",
-      "cast": "",
-      "why": "A gripping, gut-wrenching thriller that delivers suspense in almost unbearable doses, \"In the Line of Fire\" showcases Clint Eastwood at his finest.",
-      "tags": [
-        "Drama"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/a9/69/b0/mzi.gqioswgp.jpg/300x450bb.png"
-    },
-    {
-      "title": "Life Below Zero°",
-      "year": 2013,
-      "kind": "TV series",
-      "cast": "National Geographic",
-      "why": "8/10 on TVmaze · Nature · ~60 min",
-      "tags": [
-        "Nature"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/542/1356079.jpg"
-    },
-    {
-      "title": "A Christmas Story",
-      "year": 1983,
-      "kind": "Movie",
-      "cast": "",
-      "why": "It's the final days before Christmas in early 1940s Cleveland, and 9-year-old Ralphie wants one thing from Santa Clause more than anything else: a…",
-      "tags": [
-        "Comedy"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/9f/fc/84/9ffc8472-4959-c571-e32a-2f1087a31c82/pr_source.lsr/300x450bb.png"
-    },
-    {
-      "title": "Last Week Tonight with John Oliver",
-      "year": 2014,
-      "kind": "TV series",
-      "cast": "HBO",
-      "why": "7.8/10 on TVmaze · Comedy · ~31 min",
-      "tags": [
-        "Comedy"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/615/1537812.jpg"
-    },
-    {
-      "title": "Wildwood",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Wildwood is a handcrafted epic fantasy that transports audiences into a secret, dangerously alive world.",
-      "tags": [
-        "Action & Adventure"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/09/54/55095453-24d1-d810-aa82-9ab84cd058a7/Wildwood_iTunes_BoxArt_2000x3000.jpg/300x450bb.png"
-    },
-    {
-      "title": "Murdoch Mysteries",
-      "year": 2008,
-      "kind": "TV series",
-      "cast": "CBC Gem",
-      "why": "8.1/10 on TVmaze · Drama / Crime · ~60 min",
-      "tags": [
-        "Drama",
-        "Crime"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610487.jpg"
-    },
-    {
-      "title": "Resident Evil",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling — and terrifying — reinvention of the Resident Evil…",
-      "tags": [
-        "Horror"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/73/ea/5573ea8f-0627-4e78-194f-9498c5fd75c8/DP_10615928_RESIDENTEVIL_2026_2000x3000_HEKeyArt.jpg/300x450bb.png"
-    },
-    {
-      "title": "Shetland",
-      "year": 2013,
+      "title": "Line of Duty",
+      "year": 2012,
       "kind": "TV series",
       "cast": "BBC One",
-      "why": "7.9/10 on TVmaze · Drama / Crime · ~60 min",
+      "why": "8.5/10 on TVmaze · Drama / Crime · ~62 min",
       "tags": [
         "Drama",
         "Crime"
       ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1627908.jpg"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/199/499692.jpg"
     },
     {
-      "title": "Dr. Seuss' How the Grinch Stole Christmas",
-      "year": 2000,
+      "title": "Dune",
+      "year": 2021,
       "kind": "Movie",
       "cast": "",
-      "why": "Discover the magic of the Mean One this holiday season! Oscar-winning director Ron Howard and Oscar®-winning producer Brian Grazer bring Christmas'…",
+      "why": "A mythic and emotionally charged hero’s journey, “Dune” tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny…",
       "tags": [
-        "Comedy"
+        "Sci-Fi & Fantasy"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video118/v4/bf/0b/e1/bf0be135-a099-6281-4a63-84faf9ac15be/contsched.kgbrgwoe.lsr/300x450bb.png"
-    },
-    {
-      "title": "Gold Rush",
-      "year": 2010,
-      "kind": "TV series",
-      "cast": "Discovery",
-      "why": "8/10 on TVmaze · Action / Adventure · ~67 min",
-      "tags": [
-        "Action",
-        "Adventure"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610104.jpg"
-    },
-    {
-      "title": "The Only Living Pickpocket in New York",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York.",
-      "tags": [
-        "Drama"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6c/0f/08/6c0f0877-b5f1-e571-6e95-275d8484c740/SPE_OLPNY_TH_ITUNES_WW_ARTWORK_EN-US_2000x3000_5LZDOO000006Z9.jpg/300x450bb.png"
-    },
-    {
-      "title": "Criminal Minds",
-      "year": 2005,
-      "kind": "TV series",
-      "cast": "Paramount+",
-      "why": "8.1/10 on TVmaze · Drama / Crime · ~59 min",
-      "tags": [
-        "Drama",
-        "Crime"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/626/1567475.jpg"
-    },
-    {
-      "title": "National Lampoon's Christmas Vacation",
-      "year": 1989,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Clark Griswold, the well-intentioned, walking disaster who has dragged his family through the horrors of traveling in two previous National Lampoon…",
-      "tags": [
-        "Comedy"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/3e/8c/a5/3e8ca58e-6012-a6c1-6319-1e9c975e9dd9/pr_source.lsr/300x450bb.png"
-    },
-    {
-      "title": "True Detective",
-      "year": 2014,
-      "kind": "TV series",
-      "cast": "HBO",
-      "why": "8.1/10 on TVmaze · Drama / Crime · ~63 min",
-      "tags": [
-        "Drama",
-        "Crime"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/490/1226764.jpg"
-    },
-    {
-      "title": "A Fistful of Dollars",
-      "year": 1967,
-      "kind": "Movie",
-      "cast": "",
-      "why": "A pancho-clad, cigar-chewing, mysterious 'Man with No Name' rides into a small frontier town which is embroiled in a struggle for power between two…",
-      "tags": [
-        "Western"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/47/cc/61/47cc619c-6167-ecfe-4789-9b92a4b5cfc0/pr_source.lsr/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/15/53/b9/1553b93b-25b7-cbed-eff5-34d8efe8e09a/pr_source.lsr/300x450bb.png"
     },
     {
       "title": "Chicago P.D.",
@@ -241,38 +60,219 @@
       "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611897.jpg"
     },
     {
-      "title": "Daddy's Home 2",
-      "year": 2017,
+      "title": "Heart of the Beast",
+      "year": 2026,
       "kind": "Movie",
       "cast": "",
-      "why": "Get ready for the DADDY of all family comedies! When it comes to raising their kids, Dusty (Mark Wahlberg) and Brad (Will Ferrell) finally have this…",
+      "why": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving…",
       "tags": [
-        "Comedy"
+        "Action & Adventure"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/00/4f/d3/004fd363-2be5-5d6c-3e55-518d7e609f74/DaddysHome2_2000x3000.jpg/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/66/4c/c9/664cc989-15d8-c0b0-f272-848ce2ea11af/Heart_of_the_Beast_EN_2000x3000.jpg/300x450bb.png"
     },
     {
-      "title": "Death in Paradise",
-      "year": 2011,
+      "title": "Murdoch Mysteries",
+      "year": 2008,
       "kind": "TV series",
-      "cast": "BBC One",
-      "why": "7.9/10 on TVmaze · Drama / Crime · ~60 min",
+      "cast": "CBC Gem",
+      "why": "8.1/10 on TVmaze · Drama / Crime · ~60 min",
       "tags": [
         "Drama",
         "Crime"
       ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/611/1528316.jpg"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610487.jpg"
     },
     {
-      "title": "I Play Rocky",
+      "title": "Spider-Man: Brand New Day",
       "year": 2026,
       "kind": "Movie",
       "cast": "",
-      "why": "The electrifying true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds.",
+      "why": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his…",
       "tags": [
-        "Drama"
+        "Action & Adventure"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/300x450bb.png"
+    },
+    {
+      "title": "World Series of Poker",
+      "year": 2006,
+      "kind": "TV series",
+      "cast": "PokerGO",
+      "why": "7.8/10 on TVmaze · Sports · ~82 min",
+      "tags": [
+        "Sports"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/1/4656.jpg"
+    },
+    {
+      "title": "Paper Tiger",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "In 1986 New York, family man Irwin (Miles Teller) and his ex-cop brother, Gary, (Adam Driver) find themselves pulled into a dangerous confrontation…",
+      "tags": [
+        "Thriller"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/4d/be/d1/4dbed151-1dec-9d03-11bd-d08142b038b5/Paper_Tiger_Apple_2000x3000_Keyart.png/300x450bb.png"
+    },
+    {
+      "title": "Peaky Blinders",
+      "year": 2013,
+      "kind": "TV series",
+      "cast": "BBC One",
+      "why": "8.5/10 on TVmaze · Drama / Crime · ~61 min",
+      "tags": [
+        "Drama",
+        "Crime"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/48/122213.jpg"
+    },
+    {
+      "title": "White Christmas",
+      "year": 1954,
+      "kind": "Movie",
+      "cast": "",
+      "why": "After leaving the Army after W.W.II, Bob Wallace and Phil Davis team up to become a top song-and-dance act.",
+      "tags": [
+        "Holiday"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/2b/41/5b/2b415b1b-e584-6961-7e74-dc8cd4956b88/WhiteChristmas_2019Update_EN_2000x3000.jpg/300x450bb.png"
+    },
+    {
+      "title": "8 Out of 10 Cats Does Countdown",
+      "year": 2012,
+      "kind": "TV series",
+      "cast": "Channel 4",
+      "why": "7.9/10 on TVmaze · Comedy · ~60 min",
+      "tags": [
+        "Comedy"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/608/1522321.jpg"
+    },
+    {
+      "title": "The Cat In the Hat",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Meet the Cat in the Hat you don't know! In the tradition of Dr. Seuss, The Cat in the Hat is an all-new, epic adventure where mischief, magic and…",
+      "tags": [
+        "Comedy"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d9/4f/82/d94f82d3-482f-ccef-89e9-2c577d3efd4a/CatintheHat_2026_PREM_V_KA_TT_2000x3000_300dpi_EN.jpg/300x450bb.png"
+    },
+    {
+      "title": "Grey's Anatomy",
+      "year": 2005,
+      "kind": "TV series",
+      "cast": "ABC",
+      "why": "7.6/10 on TVmaze · Drama / Romance · ~60 min",
+      "tags": [
+        "Drama",
+        "Romance"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611931.jpg"
+    },
+    {
+      "title": "Illumination Presents: Dr. Seuss' The Grinch",
+      "year": 2018,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Illumination and Universal Pictures present The Grinch, based on Dr. Seuss' beloved classic.",
+      "tags": [
+        "Kids & Family"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/3b/ff/bb/3bffbba0-0e10-ec77-26a3-6b8561739de5/Grinch_Holiday_LSR_2000x3000.png/300x450bb.png"
+    },
+    {
+      "title": "See No Evil",
+      "year": 2015,
+      "kind": "TV series",
+      "cast": "Investigation Discovery",
+      "why": "8.1/10 on TVmaze · Drama / Crime · ~60 min",
+      "tags": [
+        "Drama",
+        "Crime"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/499/1248505.jpg"
+    },
+    {
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Dune: Part Two explores the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a warpath of revenge against the…",
+      "tags": [
+        "Action & Adventure"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/71/a8/31/71a8312e-a20a-29b2-af70-5cab08908657/aca7621e-74e7-419a-96cd-5aaff99fb0cc_DUNE_PART2_V_DD_KA_TT_2000x3000_300dpi_EN-srgb.lsr/300x450bb.png"
+    },
+    {
+      "title": "True Detective",
+      "year": 2014,
+      "kind": "TV series",
+      "cast": "HBO",
+      "why": "8.1/10 on TVmaze · Drama / Crime · ~63 min",
+      "tags": [
+        "Drama",
+        "Crime"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/490/1226764.jpg"
+    },
+    {
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "year": 2001,
+      "kind": "Movie",
+      "cast": "",
+      "why": "In this enchanting film adaptation of J.K. Rowling's delightful bestseller, Harry Potter learns on his 11th birthday that he is the orphaned first…",
+      "tags": [
+        "Kids & Family"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/67/8b/cf/678bcf7e-98b7-1810-01a0-52ed78ad041b/HP1_SorcerersStone_2026_V_DD_KA_TT_2000x3000_300dpi_EN.jpg/300x450bb.png"
+    },
+    {
+      "title": "Expedition Unknown",
+      "year": 2015,
+      "kind": "TV series",
+      "cast": "Discovery",
+      "why": "7.6/10 on TVmaze · Adventure / Mystery · ~60 min",
+      "tags": [
+        "Adventure",
+        "Mystery"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1361732.jpg"
+    },
+    {
+      "title": "You Can See Everything",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites Nathan Fielder (The Rehearsal) and a…",
+      "tags": [
+        "Documentary"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/29/20/09/29200956-5d33-cef5-ad02-8e290100f4e9/A24-YouCanSeeEverything-Transactional-Movies-Cover.jpg/300x450bb.png"
+    },
+    {
+      "title": "Last Week Tonight with John Oliver",
+      "year": 2014,
+      "kind": "TV series",
+      "cast": "HBO",
+      "why": "7.8/10 on TVmaze · Comedy · ~31 min",
+      "tags": [
+        "Comedy"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/615/1537812.jpg"
+    },
+    {
+      "title": "The Holiday",
+      "year": 2006,
+      "kind": "Movie",
+      "cast": "",
+      "why": "In Nancy Meyers' The Holiday, a romantic comedy from the director of Something's Gotta Give and What Women Want, two women trade homes only to find…",
+      "tags": [
+        "Comedy"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/5c/dd/555cdd75-aaf0-596d-384e-e88605c75da2/DP_10385383_HOLIDAYTHE_U00282006_U0029_2000x3000_HEwithredbowKeyArt.jpg/300x450bb.png"
     }
   ]
 }
