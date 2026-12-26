@@ -1,33 +1,6 @@
 {
-  "generatedFor": "2026-12-25",
+  "generatedFor": "2026-12-26",
   "items": [
-    {
-      "title": "Veggie sushi bowls",
-      "why": "Seasoned rice, avocado, cucumber, carrot and sesame.",
-      "time": "30 min",
-      "tags": [
-        "bowl",
-        "rice"
-      ]
-    },
-    {
-      "title": "Tofu shakshuka",
-      "why": "Cumin-tomato sauce with crumbled tofu — brunch sorted.",
-      "time": "25 min",
-      "tags": [
-        "brunch",
-        "tomato"
-      ]
-    },
-    {
-      "title": "Tofu scramble breakfast burrito",
-      "why": "Turmeric tofu scramble, beans and salsa wrapped in a tortilla.",
-      "time": "15 min",
-      "tags": [
-        "breakfast",
-        "tofu"
-      ]
-    },
     {
       "title": "Chocolate avocado mousse",
       "why": "Silky dessert whizzed from avocado, cocoa and maple.",
@@ -35,63 +8,6 @@
       "tags": [
         "dessert",
         "easy"
-      ]
-    },
-    {
-      "title": "Padron peppers",
-      "why": "Plant-based Spanish recipe from TheMealDB.",
-      "time": "",
-      "tags": [
-        "Spanish",
-        "Vegan"
-      ],
-      "img": "https://www.themealdb.com/images/media/meals/0ljvc51763248075.jpg"
-    },
-    {
-      "title": "Vegan Chocolate Cake",
-      "why": "Plant-based United States recipe from TheMealDB.",
-      "time": "",
-      "tags": [
-        "United States",
-        "Vegan"
-      ],
-      "img": "https://www.themealdb.com/images/media/meals/qxutws1486978099.jpg"
-    },
-    {
-      "title": "Butternut squash risotto",
-      "why": "Creamy roasted squash risotto with sage.",
-      "time": "40 min",
-      "tags": [
-        "risotto",
-        "cozy"
-      ]
-    },
-    {
-      "title": "Crispy chickpea pita",
-      "why": "Spiced roasted chickpeas, salad and garlic sauce in warm pita.",
-      "time": "25 min",
-      "tags": [
-        "pita",
-        "chickpea"
-      ]
-    },
-    {
-      "title": "Red onion pickle",
-      "why": "Plant-based Norway recipe from TheMealDB.",
-      "time": "",
-      "tags": [
-        "Norway",
-        "Vegan"
-      ],
-      "img": "https://www.themealdb.com/images/media/meals/ppodrp1762325183.jpg"
-    },
-    {
-      "title": "Jackfruit BBQ sandwiches",
-      "why": "Shredded jackfruit in smoky BBQ sauce on toasted buns.",
-      "time": "35 min",
-      "tags": [
-        "sandwich",
-        "bbq"
       ]
     },
     {
@@ -105,42 +21,6 @@
       "img": "https://www.themealdb.com/images/media/meals/21yc5s1760524759.jpg"
     },
     {
-      "title": "Mediterranean chickpea salad",
-      "why": "Chickpeas, cucumber, olives and herbs with lemon dressing.",
-      "time": "15 min",
-      "tags": [
-        "no-cook",
-        "salad"
-      ]
-    },
-    {
-      "title": "Crispy smashed potatoes",
-      "why": "Crushed baby potatoes roasted until crisp, with herb aioli.",
-      "time": "40 min",
-      "tags": [
-        "side",
-        "potatoes"
-      ]
-    },
-    {
-      "title": "Black bean tacos",
-      "why": "Smoky spiced black beans, avocado and quick pickled onion.",
-      "time": "20 min",
-      "tags": [
-        "tacos",
-        "quick"
-      ]
-    },
-    {
-      "title": "Peanut noodles with edamame",
-      "why": "Fast noodles in a peanut-lime sauce with edamame and cucumber.",
-      "time": "15 min",
-      "tags": [
-        "noodles",
-        "quick"
-      ]
-    },
-    {
       "title": "Roast fennel and aubergine paella",
       "why": "Plant-based Spanish recipe from TheMealDB.",
       "time": "",
@@ -151,59 +31,41 @@
       "img": "https://www.themealdb.com/images/media/meals/1520081754.jpg"
     },
     {
-      "title": "Vegan Lasagna",
-      "why": "Plant-based Italian recipe from TheMealDB.",
-      "time": "",
+      "title": "Pesto pasta with peas",
+      "why": "Basil-spinach pesto tossed with pasta and sweet peas.",
+      "time": "20 min",
       "tags": [
-        "Italian",
-        "Vegan"
-      ],
-      "img": "https://www.themealdb.com/images/media/meals/rvxxuy1468312893.jpg"
-    },
-    {
-      "title": "Stuffed bell peppers",
-      "why": "Rice, black beans and corn baked in sweet peppers.",
-      "time": "45 min",
-      "tags": [
-        "bake",
-        "meal-prep"
+        "pasta",
+        "basil"
       ]
     },
     {
-      "title": "Banana oat pancakes",
-      "why": "Fluffy banana-oat pancakes with maple syrup.",
+      "title": "Tofu scramble breakfast burrito",
+      "why": "Turmeric tofu scramble, beans and salsa wrapped in a tortilla.",
       "time": "15 min",
       "tags": [
         "breakfast",
-        "sweet"
+        "tofu"
       ]
     },
     {
-      "title": "Mango black bean salsa",
-      "why": "Bright mango, bean and lime salsa for chips or tacos.",
-      "time": "10 min",
+      "title": "Quinoa tabbouleh bowl",
+      "why": "Herby quinoa, cucumber, tomato and lemon — good cold.",
+      "time": "25 min",
       "tags": [
-        "salsa",
-        "no-cook"
+        "salad",
+        "grain"
       ]
     },
     {
-      "title": "Miso glazed eggplant",
-      "why": "Sticky, savoury miso glaze on roasted eggplant.",
-      "time": "30 min",
+      "title": "Padron peppers",
+      "why": "Plant-based Spanish recipe from TheMealDB.",
+      "time": "",
       "tags": [
-        "eggplant",
-        "umami"
-      ]
-    },
-    {
-      "title": "Red lentil dal",
-      "why": "Soft red lentils simmered with cumin, turmeric and garlic.",
-      "time": "30 min",
-      "tags": [
-        "dal",
-        "one-pot"
-      ]
+        "Spanish",
+        "Vegan"
+      ],
+      "img": "https://www.themealdb.com/images/media/meals/0ljvc51763248075.jpg"
     },
     {
       "title": "Vegan banh mi",
@@ -216,12 +78,150 @@
       "img": "https://www.themealdb.com/images/media/meals/sonirb1763782831.jpg"
     },
     {
+      "title": "Stuffed bell peppers",
+      "why": "Rice, black beans and corn baked in sweet peppers.",
+      "time": "45 min",
+      "tags": [
+        "bake",
+        "meal-prep"
+      ]
+    },
+    {
+      "title": "Tofu shakshuka",
+      "why": "Cumin-tomato sauce with crumbled tofu — brunch sorted.",
+      "time": "25 min",
+      "tags": [
+        "brunch",
+        "tomato"
+      ]
+    },
+    {
+      "title": "Falafel wraps with tahini",
+      "why": "Crispy chickpea falafel, salad and garlicky tahini in flatbread.",
+      "time": "35 min",
+      "tags": [
+        "wrap",
+        "chickpea"
+      ]
+    },
+    {
+      "title": "Vegan Lasagna",
+      "why": "Plant-based Italian recipe from TheMealDB.",
+      "time": "",
+      "tags": [
+        "Italian",
+        "Vegan"
+      ],
+      "img": "https://www.themealdb.com/images/media/meals/rvxxuy1468312893.jpg"
+    },
+    {
       "title": "White bean & kale stew",
       "why": "Rustic white bean stew with kale and rosemary.",
       "time": "35 min",
       "tags": [
         "stew",
         "greens"
+      ]
+    },
+    {
+      "title": "Butternut squash risotto",
+      "why": "Creamy roasted squash risotto with sage.",
+      "time": "40 min",
+      "tags": [
+        "risotto",
+        "cozy"
+      ]
+    },
+    {
+      "title": "Mushroom stroganoff",
+      "why": "Mushrooms in a creamy mustard-paprika sauce over noodles.",
+      "time": "35 min",
+      "tags": [
+        "mushroom",
+        "comfort"
+      ]
+    },
+    {
+      "title": "Mediterranean chickpea salad",
+      "why": "Chickpeas, cucumber, olives and herbs with lemon dressing.",
+      "time": "15 min",
+      "tags": [
+        "no-cook",
+        "salad"
+      ]
+    },
+    {
+      "title": "Banana oat pancakes",
+      "why": "Fluffy banana-oat pancakes with maple syrup.",
+      "time": "15 min",
+      "tags": [
+        "breakfast",
+        "sweet"
+      ]
+    },
+    {
+      "title": "Veggie sushi bowls",
+      "why": "Seasoned rice, avocado, cucumber, carrot and sesame.",
+      "time": "30 min",
+      "tags": [
+        "bowl",
+        "rice"
+      ]
+    },
+    {
+      "title": "Slow-cooker veggie curry",
+      "why": "Throw vegetables, chickpeas and coconut milk in and walk away.",
+      "time": "4 hr",
+      "tags": [
+        "slow-cooker",
+        "curry"
+      ]
+    },
+    {
+      "title": "Vegan Chocolate Cake",
+      "why": "Plant-based United States recipe from TheMealDB.",
+      "time": "",
+      "tags": [
+        "United States",
+        "Vegan"
+      ],
+      "img": "https://www.themealdb.com/images/media/meals/qxutws1486978099.jpg"
+    },
+    {
+      "title": "Sweet potato & black bean chili",
+      "why": "Smoky, filling chili that gets better the next day.",
+      "time": "45 min",
+      "tags": [
+        "chili",
+        "batch"
+      ]
+    },
+    {
+      "title": "Red onion pickle",
+      "why": "Plant-based Norway recipe from TheMealDB.",
+      "time": "",
+      "tags": [
+        "Norway",
+        "Vegan"
+      ],
+      "img": "https://www.themealdb.com/images/media/meals/ppodrp1762325183.jpg"
+    },
+    {
+      "title": "Lentil bolognese",
+      "why": "Hearty lentil sauce for pasta — good for a batch cook.",
+      "time": "40 min",
+      "tags": [
+        "pasta",
+        "batch"
+      ]
+    },
+    {
+      "title": "Roasted cauliflower tahini bowl",
+      "why": "Charred cauliflower, grains and lemony tahini sauce.",
+      "time": "35 min",
+      "tags": [
+        "bowl",
+        "roasting"
       ]
     }
   ]
