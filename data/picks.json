@@ -1,121 +1,6 @@
 {
-  "generatedFor": "2026-12-27",
+  "generatedFor": "2026-12-28",
   "items": [
-    {
-      "title": "Death in Paradise",
-      "year": 2011,
-      "kind": "TV series",
-      "cast": "BBC One",
-      "why": "7.9/10 on TVmaze · Drama / Crime · ~60 min",
-      "tags": [
-        "Drama",
-        "Crime"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/611/1528316.jpg"
-    },
-    {
-      "title": "Michael",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Michael is the cinematic portrayal of the life and legacy of one of the most influential artists the world has ever known.",
-      "tags": [
-        "Drama"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/96/6f/02/966f02ff-4212-fafe-3c8c-fc03b4541ca3/Michael_iTunesStore_Movies_Cvr.png/300x450bb.png"
-    },
-    {
-      "title": "American Dad!",
-      "year": 2005,
-      "kind": "TV series",
-      "cast": "FOX",
-      "why": "7.5/10 on TVmaze · Comedy / Family · ~30 min",
-      "tags": [
-        "Comedy",
-        "Family"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/611/1528249.jpg"
-    },
-    {
-      "title": "Resident Evil",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "From the mind of visionary filmmaker Zach Cregger (Weapons, Barbarian) comes a thrilling — and terrifying — reinvention of the Resident Evil…",
-      "tags": [
-        "Horror"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/55/73/ea/5573ea8f-0627-4e78-194f-9498c5fd75c8/DP_10615928_RESIDENTEVIL_2026_2000x3000_HEKeyArt.jpg/300x450bb.png"
-    },
-    {
-      "title": "Grey's Anatomy",
-      "year": 2005,
-      "kind": "TV series",
-      "cast": "ABC",
-      "why": "7.6/10 on TVmaze · Drama / Romance · ~60 min",
-      "tags": [
-        "Drama",
-        "Romance"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611931.jpg"
-    },
-    {
-      "title": "National Lampoon's Christmas Vacation",
-      "year": 1989,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Clark Griswold, the well-intentioned, walking disaster who has dragged his family through the horrors of traveling in two previous National Lampoon…",
-      "tags": [
-        "Comedy"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/3e/8c/a5/3e8ca58e-6012-a6c1-6319-1e9c975e9dd9/pr_source.lsr/300x450bb.png"
-    },
-    {
-      "title": "Chicago Fire",
-      "year": 2012,
-      "kind": "TV series",
-      "cast": "NBC",
-      "why": "7.9/10 on TVmaze · Drama / Action · ~60 min",
-      "tags": [
-        "Drama",
-        "Action"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611896.jpg"
-    },
-    {
-      "title": "Dune",
-      "year": 2021,
-      "kind": "Movie",
-      "cast": "",
-      "why": "A mythic and emotionally charged hero’s journey, “Dune” tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny…",
-      "tags": [
-        "Sci-Fi & Fantasy"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video116/v4/15/53/b9/1553b93b-25b7-cbed-eff5-34d8efe8e09a/pr_source.lsr/300x450bb.png"
-    },
-    {
-      "title": "Bondi Rescue",
-      "year": 2006,
-      "kind": "TV series",
-      "cast": "Network 10",
-      "why": "7.7/10 on TVmaze · Drama / Action · ~30 min",
-      "tags": [
-        "Drama",
-        "Action"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/150/377279.jpg"
-    },
-    {
-      "title": "Clayface",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "“Clayface” unravels one man’s horrifying descent from rising Hollywood star to revenge-filled monster in a story that explores the loss of one’s…",
-      "tags": [
-        "Horror"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/61/80/60/6180607b-8c74-3c21-3dee-6cd9b9e7be90/Clayface_STD_PREM_V_KA_TT_2000x3000_300dpi_EN.jpg/300x450bb.png"
-    },
     {
       "title": "Criminal Minds",
       "year": 2005,
@@ -129,15 +14,128 @@
       "img": "https://static.tvmaze.com/uploads/images/medium_portrait/626/1567475.jpg"
     },
     {
-      "title": "It's a Wonderful Life",
-      "year": 1947,
+      "title": "Buddy",
+      "year": 2026,
       "kind": "Movie",
       "cast": "",
-      "why": "George Bailey has so many problems he is thinking about ending it all – and it’s Christmas!",
+      "why": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn -…",
       "tags": [
-        "Holiday"
+        "Horror"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/45/09/71/45097101-16a5-d2c5-023d-b6519fbc12e4/Its_a_Wonderful_Life_US_2000x3000.png/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/bb/eb/57bbeb9a-7c80-667a-ad01-36e44781e245/Buddy_U00282026_U0029_iTunesStore_2000x3000_CoverArt.png/300x450bb.png"
+    },
+    {
+      "title": "Bob's Burgers",
+      "year": 2011,
+      "kind": "TV series",
+      "cast": "FOX",
+      "why": "7.9/10 on TVmaze · Comedy / Family · ~30 min",
+      "tags": [
+        "Comedy",
+        "Family"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/589/1474468.jpg"
+    },
+    {
+      "title": "The Social Reckoning",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Inspired by true events and the whistleblower who started the social media reckoning we're seeing play out today, this Aaron Sorkin original…",
+      "tags": [
+        "Drama"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/54/85/0d/54850d35-8ab4-0a37-c1e5-4ecd919492f1/DP_10683010_SOCIALRECKONINGTHE_2000x3000_HENoTextKeyArt.jpg/300x450bb.png"
+    },
+    {
+      "title": "Impractical Jokers",
+      "year": 2011,
+      "kind": "TV series",
+      "cast": "TBS",
+      "why": "7.7/10 on TVmaze · Comedy · ~31 min",
+      "tags": [
+        "Comedy"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/633/1583027.jpg"
+    },
+    {
+      "title": "Primetime",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Inspired by true events in 2006, To Catch a Predator host Chris Hansen (Robert Pattinson) sets out to make television history.",
+      "tags": [
+        "Thriller"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/80/61/85/80618575-5bd7-88d9-1a2f-3be8bc13ea39/A24-Primetime-Transactional-Movies-Cover.jpg/300x450bb.png"
+    },
+    {
+      "title": "Chicago P.D.",
+      "year": 2014,
+      "kind": "TV series",
+      "cast": "NBC",
+      "why": "8/10 on TVmaze · Drama / Crime · ~60 min",
+      "tags": [
+        "Drama",
+        "Crime"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611897.jpg"
+    },
+    {
+      "title": "Unforgiven",
+      "year": 1993,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Clint Eastwood and Morgan Freeman play retired, down-on-their-luck outlaws who pick up their guns one last time to collect a bounty offered by the…",
+      "tags": [
+        "Western"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/09/34/2b/09342b1f-07e2-ebe4-c0d9-c3120c0d73aa/pr_source.lsr/300x450bb.png"
+    },
+    {
+      "title": "World Series of Poker",
+      "year": 2006,
+      "kind": "TV series",
+      "cast": "PokerGO",
+      "why": "7.8/10 on TVmaze · Sports · ~82 min",
+      "tags": [
+        "Sports"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/1/4656.jpg"
+    },
+    {
+      "title": "You Can See Everything",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites Nathan Fielder (The Rehearsal) and a…",
+      "tags": [
+        "Documentary"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/29/20/09/29200956-5d33-cef5-ad02-8e290100f4e9/A24-YouCanSeeEverything-Transactional-Movies-Cover.jpg/300x450bb.png"
+    },
+    {
+      "title": "Gold Rush",
+      "year": 2010,
+      "kind": "TV series",
+      "cast": "Discovery",
+      "why": "8.1/10 on TVmaze · Action / Adventure · ~68 min",
+      "tags": [
+        "Action",
+        "Adventure"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610104.jpg"
+    },
+    {
+      "title": "The Only Living Pickpocket in New York",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York.",
+      "tags": [
+        "Drama"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6c/0f/08/6c0f0877-b5f1-e571-6e95-275d8484c740/SPE_OLPNY_TH_ITUNES_WW_ARTWORK_EN-US_2000x3000_5LZDOO000006Z9.jpg/300x450bb.png"
     },
     {
       "title": "Peaky Blinders",
@@ -152,38 +150,83 @@
       "img": "https://static.tvmaze.com/uploads/images/medium_portrait/48/122213.jpg"
     },
     {
-      "title": "The Odyssey",
+      "title": "The History of Concrete",
       "year": 2026,
       "kind": "Movie",
       "cast": "",
-      "why": "Christopher Nolan brings Homer's foundational saga of heroes, gods and monsters to the screen as a mythic action epic shot around the globe.",
+      "why": "Following the finale of his acclaimed HBO series “How To with John Wilson”, NYC documentarian John Wilson looks to the bedrock of his beloved New…",
       "tags": [
-        "Action & Adventure"
+        "Documentary"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1a/0c/36/1a0c369a-92b2-fde6-3abd-9ecdc2fc7845/MAG_HISTORY_OF_CONCRETE_THE_TH_POSTER_WW_ARTWORK_EN_2000x3000_5JPP3G00000214.jpg/300x450bb.png"
     },
     {
-      "title": "True Detective",
+      "title": "Last Week Tonight with John Oliver",
       "year": 2014,
       "kind": "TV series",
       "cast": "HBO",
-      "why": "8.1/10 on TVmaze · Drama / Crime · ~63 min",
-      "tags": [
-        "Drama",
-        "Crime"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/490/1226764.jpg"
-    },
-    {
-      "title": "The Holiday",
-      "year": 2006,
-      "kind": "Movie",
-      "cast": "",
-      "why": "In Nancy Meyers' The Holiday, a romantic comedy from the director of Something's Gotta Give and What Women Want, two women trade homes only to find…",
+      "why": "7.8/10 on TVmaze · Comedy · ~31 min",
       "tags": [
         "Comedy"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/55/5c/dd/555cdd75-aaf0-596d-384e-e88605c75da2/DP_10385383_HOLIDAYTHE_U00282006_U0029_2000x3000_HEwithredbowKeyArt.jpg/300x450bb.png"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/615/1537812.jpg"
+    },
+    {
+      "title": "The Outlaw Josey Wales",
+      "year": 1976,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Academy Award winner Clint Eastwood stars in and directs this fast-paced Western about the fight for vengeance by a Missouri farmer whose family is…",
+      "tags": [
+        "Drama"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/af/12/3c/af123c14-9913-ae27-4761-1eb1fc50ef9f/OutlawJoseyWales_4K_V_DD_KA_TT_2000x3000_300dpi_EN.jpg/300x450bb.png"
+    },
+    {
+      "title": "Expedition Unknown",
+      "year": 2015,
+      "kind": "TV series",
+      "cast": "Discovery",
+      "why": "7.6/10 on TVmaze · Adventure / Mystery · ~60 min",
+      "tags": [
+        "Adventure",
+        "Mystery"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1361732.jpg"
+    },
+    {
+      "title": "Heart of the Beast",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving…",
+      "tags": [
+        "Action & Adventure"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/66/4c/c9/664cc989-15d8-c0b0-f272-848ce2ea11af/Heart_of_the_Beast_EN_2000x3000.jpg/300x450bb.png"
+    },
+    {
+      "title": "Grey's Anatomy",
+      "year": 2005,
+      "kind": "TV series",
+      "cast": "ABC",
+      "why": "7.6/10 on TVmaze · Drama / Romance · ~60 min",
+      "tags": [
+        "Drama",
+        "Romance"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611931.jpg"
+    },
+    {
+      "title": "Wicker",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Wicker is an audacious comedic fable about sex, marriage, and social convention, centering on a wholly original love story.",
+      "tags": [
+        "Comedy"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0c/2c/22/0c2c2234-caef-ebc2-6a3a-5b6de46530b0/Wicker_MGM_Poster_2000x3000.jpg/300x450bb.png"
     },
     {
       "title": "Call the Midwife",
@@ -198,82 +241,38 @@
       "img": "https://static.tvmaze.com/uploads/images/medium_portrait/608/1520011.jpg"
     },
     {
-      "title": "Heart of the Beast",
+      "title": "Spider-Man: Brand New Day",
       "year": 2026,
       "kind": "Movie",
       "cast": "",
-      "why": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving…",
+      "why": "It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his…",
       "tags": [
         "Action & Adventure"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/66/4c/c9/664cc989-15d8-c0b0-f272-848ce2ea11af/Heart_of_the_Beast_EN_2000x3000.jpg/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/300x450bb.png"
     },
     {
-      "title": "Not Going Out",
-      "year": 2006,
-      "kind": "TV series",
-      "cast": "BBC iPlayer",
-      "why": "7.7/10 on TVmaze · Comedy · ~30 min",
-      "tags": [
-        "Comedy"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/645/1613882.jpg"
-    },
-    {
-      "title": "The Muppet Christmas Carol",
-      "year": 1992,
-      "kind": "Movie",
-      "cast": "",
-      "why": "'Tis the season for love, laughter, and one of the most cherished stories of all time!",
-      "tags": [
-        "Kids & Family"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/d2/fe/96/d2fe968b-0096-2925-e624-ee9700e190e7/DIS_MUPPET_CHRISTMAS_ENGLISH_POST_HOLIDAY_WW_ARTWORK_EN_2000x3000_2K1HPJ000000K0.png/300x450bb.png"
-    },
-    {
-      "title": "Impractical Jokers",
-      "year": 2011,
-      "kind": "TV series",
-      "cast": "TBS",
-      "why": "7.7/10 on TVmaze · Comedy · ~31 min",
-      "tags": [
-        "Comedy"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/633/1583027.jpg"
-    },
-    {
-      "title": "The Holdovers",
-      "year": 2023,
-      "kind": "Movie",
-      "cast": "",
-      "why": "From acclaimed director Alexander Payne, The Holdovers follows a curmudgeonly instructor (Paul Giamatti) at a New England prep school who is forced…",
-      "tags": [
-        "Comedy"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d5/5a/f7/d55af7e6-6051-5c17-d7ac-e3ed5c1c5215/TheHoldovers_LSR_2000x3000.png/300x450bb.png"
-    },
-    {
-      "title": "Robot Chicken",
+      "title": "Deadliest Catch",
       "year": 2005,
       "kind": "TV series",
-      "cast": "Adult Swim",
-      "why": "7.5/10 on TVmaze · Comedy / Science-Fiction · ~15 min",
+      "cast": "Discovery",
+      "why": "7.5/10 on TVmaze · Action / Adventure · ~54 min",
       "tags": [
-        "Comedy",
-        "Science-Fiction"
+        "Action",
+        "Adventure"
       ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/587/1468712.jpg"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1362281.jpg"
     },
     {
-      "title": "The Hunger Games: Catching Fire",
-      "year": 2013,
+      "title": "Pride & Prejudice",
+      "year": 2005,
       "kind": "Movie",
       "cast": "",
-      "why": "Academy Award® winner Jennifer Lawrence returns as Katniss Everdeen in this thrilling second adventure from THE HUNGER GAMES saga.",
+      "why": "One of the greatest love stories of all time, Pride & Prejudice, comes to the screen in a glorious new adaptation starring Keira Knightley.",
       "tags": [
-        "Action & Adventure"
+        "Romance"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/2d/44/f3/2d44f38b-fe5d-b50e-23ee-20d6f0260613/THG_CatchingFire_iTunes_Transactional-Movies-Cover.png/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/ea/d8/f7/mzi.rjdleiwz.jpg/300x450bb.png"
     }
   ]
 }
