@@ -1,153 +1,39 @@
 {
-  "generatedFor": "2026-12-28",
+  "generatedFor": "2026-12-29",
   "items": [
     {
-      "title": "Criminal Minds",
-      "year": 2005,
+      "title": "Chicago Fire",
+      "year": 2012,
       "kind": "TV series",
-      "cast": "Paramount+",
-      "why": "8.1/10 on TVmaze · Drama / Crime · ~59 min",
+      "cast": "NBC",
+      "why": "7.9/10 on TVmaze · Drama / Action · ~60 min",
       "tags": [
         "Drama",
-        "Crime"
+        "Action"
       ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/626/1567475.jpg"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611896.jpg"
     },
     {
-      "title": "Buddy",
+      "title": "The Cat In the Hat",
       "year": 2026,
       "kind": "Movie",
       "cast": "",
-      "why": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn -…",
-      "tags": [
-        "Horror"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/57/bb/eb/57bbeb9a-7c80-667a-ad01-36e44781e245/Buddy_U00282026_U0029_iTunesStore_2000x3000_CoverArt.png/300x450bb.png"
-    },
-    {
-      "title": "Bob's Burgers",
-      "year": 2011,
-      "kind": "TV series",
-      "cast": "FOX",
-      "why": "7.9/10 on TVmaze · Comedy / Family · ~30 min",
-      "tags": [
-        "Comedy",
-        "Family"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/589/1474468.jpg"
-    },
-    {
-      "title": "The Social Reckoning",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Inspired by true events and the whistleblower who started the social media reckoning we're seeing play out today, this Aaron Sorkin original…",
-      "tags": [
-        "Drama"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/54/85/0d/54850d35-8ab4-0a37-c1e5-4ecd919492f1/DP_10683010_SOCIALRECKONINGTHE_2000x3000_HENoTextKeyArt.jpg/300x450bb.png"
-    },
-    {
-      "title": "Impractical Jokers",
-      "year": 2011,
-      "kind": "TV series",
-      "cast": "TBS",
-      "why": "7.7/10 on TVmaze · Comedy · ~31 min",
+      "why": "Meet the Cat in the Hat you don't know! In the tradition of Dr. Seuss, The Cat in the Hat is an all-new, epic adventure where mischief, magic and…",
       "tags": [
         "Comedy"
       ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/633/1583027.jpg"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d9/4f/82/d94f82d3-482f-ccef-89e9-2c577d3efd4a/CatintheHat_2026_PREM_V_KA_TT_2000x3000_300dpi_EN.jpg/300x450bb.png"
     },
     {
-      "title": "Primetime",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Inspired by true events in 2006, To Catch a Predator host Chris Hansen (Robert Pattinson) sets out to make television history.",
-      "tags": [
-        "Thriller"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/80/61/85/80618575-5bd7-88d9-1a2f-3be8bc13ea39/A24-Primetime-Transactional-Movies-Cover.jpg/300x450bb.png"
-    },
-    {
-      "title": "Chicago P.D.",
-      "year": 2014,
+      "title": "8 Out of 10 Cats Does Countdown",
+      "year": 2012,
       "kind": "TV series",
-      "cast": "NBC",
-      "why": "8/10 on TVmaze · Drama / Crime · ~60 min",
+      "cast": "Channel 4",
+      "why": "7.9/10 on TVmaze · Comedy · ~60 min",
       "tags": [
-        "Drama",
-        "Crime"
+        "Comedy"
       ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611897.jpg"
-    },
-    {
-      "title": "Unforgiven",
-      "year": 1993,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Clint Eastwood and Morgan Freeman play retired, down-on-their-luck outlaws who pick up their guns one last time to collect a bounty offered by the…",
-      "tags": [
-        "Western"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/09/34/2b/09342b1f-07e2-ebe4-c0d9-c3120c0d73aa/pr_source.lsr/300x450bb.png"
-    },
-    {
-      "title": "World Series of Poker",
-      "year": 2006,
-      "kind": "TV series",
-      "cast": "PokerGO",
-      "why": "7.8/10 on TVmaze · Sports · ~82 min",
-      "tags": [
-        "Sports"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/1/4656.jpg"
-    },
-    {
-      "title": "You Can See Everything",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites Nathan Fielder (The Rehearsal) and a…",
-      "tags": [
-        "Documentary"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/29/20/09/29200956-5d33-cef5-ad02-8e290100f4e9/A24-YouCanSeeEverything-Transactional-Movies-Cover.jpg/300x450bb.png"
-    },
-    {
-      "title": "Gold Rush",
-      "year": 2010,
-      "kind": "TV series",
-      "cast": "Discovery",
-      "why": "8.1/10 on TVmaze · Action / Adventure · ~68 min",
-      "tags": [
-        "Action",
-        "Adventure"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1610104.jpg"
-    },
-    {
-      "title": "The Only Living Pickpocket in New York",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "Harry Lehman (John Turturro) is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York.",
-      "tags": [
-        "Drama"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/6c/0f/08/6c0f0877-b5f1-e571-6e95-275d8484c740/SPE_OLPNY_TH_ITUNES_WW_ARTWORK_EN-US_2000x3000_5LZDOO000006Z9.jpg/300x450bb.png"
-    },
-    {
-      "title": "Peaky Blinders",
-      "year": 2013,
-      "kind": "TV series",
-      "cast": "BBC One",
-      "why": "8.5/10 on TVmaze · Drama / Crime · ~61 min",
-      "tags": [
-        "Drama",
-        "Crime"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/48/122213.jpg"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/608/1522321.jpg"
     },
     {
       "title": "The History of Concrete",
@@ -161,49 +47,26 @@
       "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/1a/0c/36/1a0c369a-92b2-fde6-3abd-9ecdc2fc7845/MAG_HISTORY_OF_CONCRETE_THE_TH_POSTER_WW_ARTWORK_EN_2000x3000_5JPP3G00000214.jpg/300x450bb.png"
     },
     {
-      "title": "Last Week Tonight with John Oliver",
-      "year": 2014,
+      "title": "Not Going Out",
+      "year": 2006,
       "kind": "TV series",
-      "cast": "HBO",
-      "why": "7.8/10 on TVmaze · Comedy · ~31 min",
+      "cast": "BBC iPlayer",
+      "why": "7.7/10 on TVmaze · Comedy · ~30 min",
       "tags": [
         "Comedy"
       ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/615/1537812.jpg"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/645/1613882.jpg"
     },
     {
-      "title": "The Outlaw Josey Wales",
-      "year": 1976,
+      "title": "The Hunger Games",
+      "year": 2012,
       "kind": "Movie",
       "cast": "",
-      "why": "Academy Award winner Clint Eastwood stars in and directs this fast-paced Western about the fight for vengeance by a Missouri farmer whose family is…",
-      "tags": [
-        "Drama"
-      ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/af/12/3c/af123c14-9913-ae27-4761-1eb1fc50ef9f/OutlawJoseyWales_4K_V_DD_KA_TT_2000x3000_300dpi_EN.jpg/300x450bb.png"
-    },
-    {
-      "title": "Expedition Unknown",
-      "year": 2015,
-      "kind": "TV series",
-      "cast": "Discovery",
-      "why": "7.6/10 on TVmaze · Adventure / Mystery · ~60 min",
-      "tags": [
-        "Adventure",
-        "Mystery"
-      ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1361732.jpg"
-    },
-    {
-      "title": "Heart of the Beast",
-      "year": 2026,
-      "kind": "Movie",
-      "cast": "",
-      "why": "After a harrowing plane crash, Special Forces veteran James Belmont (Brad Pitt) and his loyal combat dog, Odin, are stranded deep in the unforgiving…",
+      "why": "Based on the best-selling books by Suzanne Collins, The Hunger Games is the first film in the franchise.",
       "tags": [
         "Action & Adventure"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/66/4c/c9/664cc989-15d8-c0b0-f272-848ce2ea11af/Heart_of_the_Beast_EN_2000x3000.jpg/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/a6/f7/0b/a6f70b6f-4633-1fdb-826c-6a14236ea505/HungerGamesThe_iTunes_Transactional-Movies-Cover.jpg/300x450bb.png"
     },
     {
       "title": "Grey's Anatomy",
@@ -218,27 +81,118 @@
       "img": "https://static.tvmaze.com/uploads/images/medium_portrait/644/1611931.jpg"
     },
     {
-      "title": "Wicker",
+      "title": "The Odyssey",
       "year": 2026,
       "kind": "Movie",
       "cast": "",
-      "why": "Wicker is an audacious comedic fable about sex, marriage, and social convention, centering on a wholly original love story.",
+      "why": "Christopher Nolan brings Homer's foundational saga of heroes, gods and monsters to the screen as a mythic action epic shot around the globe.",
+      "tags": [
+        "Action & Adventure"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/300x450bb.png"
+    },
+    {
+      "title": "Luther",
+      "year": 2010,
+      "kind": "TV series",
+      "cast": "BBC One",
+      "why": "8.4/10 on TVmaze · Drama / Crime · ~60 min",
+      "tags": [
+        "Drama",
+        "Crime"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/179/448007.jpg"
+    },
+    {
+      "title": "Other Mommy",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Academy Award® winner Jessica Chastain stars in a terrifying trip into the darkening world of a young girl, Bela, who forms a relationship with a…",
+      "tags": [
+        "Horror"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/78/e8/73/78e873a6-5e2b-7eb5-608e-7b429b668a49/OtherMommy_LSR_2000x3000.jpg/300x450bb.png"
+    },
+    {
+      "title": "Last Week Tonight with John Oliver",
+      "year": 2014,
+      "kind": "TV series",
+      "cast": "HBO",
+      "why": "7.8/10 on TVmaze · Comedy · ~31 min",
       "tags": [
         "Comedy"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/0c/2c/22/0c2c2234-caef-ebc2-6a3a-5b6de46530b0/Wicker_MGM_Poster_2000x3000.jpg/300x450bb.png"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/615/1537812.jpg"
     },
     {
-      "title": "Call the Midwife",
-      "year": 2012,
+      "title": "Unforgiven",
+      "year": 1993,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Clint Eastwood and Morgan Freeman play retired, down-on-their-luck outlaws who pick up their guns one last time to collect a bounty offered by the…",
+      "tags": [
+        "Western"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video127/v4/09/34/2b/09342b1f-07e2-ebe4-c0d9-c3120c0d73aa/pr_source.lsr/300x450bb.png"
+    },
+    {
+      "title": "See No Evil",
+      "year": 2015,
       "kind": "TV series",
-      "cast": "BBC One",
-      "why": "8.1/10 on TVmaze · Drama / Medical · ~60 min",
+      "cast": "Investigation Discovery",
+      "why": "8.1/10 on TVmaze · Drama / Crime · ~60 min",
       "tags": [
         "Drama",
-        "Medical"
+        "Crime"
       ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/608/1520011.jpg"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/499/1248505.jpg"
+    },
+    {
+      "title": "The Good, the Bad and the Ugly",
+      "year": 1967,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Set during the Civil War, three disparate drifters... (the poncho-clad, cigar-chewing, silent but supremely confident \"Man With No Name\"--The Good;…",
+      "tags": [
+        "Western"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video1/v4/9a/2f/04/9a2f0426-f8da-6aac-0608-ac0f1aa5b591/pr_source.lsr/300x450bb.png"
+    },
+    {
+      "title": "Expedition Unknown",
+      "year": 2015,
+      "kind": "TV series",
+      "cast": "Discovery",
+      "why": "7.6/10 on TVmaze · Adventure / Mystery · ~60 min",
+      "tags": [
+        "Adventure",
+        "Mystery"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1361732.jpg"
+    },
+    {
+      "title": "Digger",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Oil tycoon and eccentric oligarch Digger Rockwell disregards science to sell the world his own tale.",
+      "tags": [
+        "Comedy"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/4f/cc/5b/4fcc5bc8-99f0-d750-916e-6063f837e247/DIGGER_V_KA_TT_2000x3000_EN.png/300x450bb.png"
+    },
+    {
+      "title": "Black Mirror",
+      "year": 2011,
+      "kind": "TV series",
+      "cast": "Netflix",
+      "why": "8.4/10 on TVmaze · Drama / Science-Fiction · ~62 min",
+      "tags": [
+        "Drama",
+        "Science-Fiction"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/564/1411764.jpg"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -252,27 +206,72 @@
       "img": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/300x450bb.png"
     },
     {
-      "title": "Deadliest Catch",
-      "year": 2005,
+      "title": "Life Below Zero°",
+      "year": 2013,
       "kind": "TV series",
-      "cast": "Discovery",
-      "why": "7.5/10 on TVmaze · Action / Adventure · ~54 min",
+      "cast": "National Geographic",
+      "why": "8/10 on TVmaze · Nature · ~60 min",
       "tags": [
-        "Action",
-        "Adventure"
+        "Nature"
       ],
-      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1362281.jpg"
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/542/1356079.jpg"
     },
     {
-      "title": "Pride & Prejudice",
-      "year": 2005,
+      "title": "I Play Rocky",
+      "year": 2026,
       "kind": "Movie",
       "cast": "",
-      "why": "One of the greatest love stories of all time, Pride & Prejudice, comes to the screen in a glorious new adaptation starring Keira Knightley.",
+      "why": "The electrifying true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds.",
       "tags": [
-        "Romance"
+        "Drama"
       ],
-      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video/ea/d8/f7/mzi.rjdleiwz.jpg/300x450bb.png"
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/300x450bb.png"
+    },
+    {
+      "title": "Criminal Minds",
+      "year": 2005,
+      "kind": "TV series",
+      "cast": "Paramount+",
+      "why": "8.1/10 on TVmaze · Drama / Crime · ~59 min",
+      "tags": [
+        "Drama",
+        "Crime"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/626/1567475.jpg"
+    },
+    {
+      "title": "Killing Castro",
+      "year": 2026,
+      "kind": "Movie",
+      "cast": "",
+      "why": "Directed by Eif Rivera, from Curtis “50 Cent” Jackson (G-Unit Films) and DJ Khaled (We The Best Films), KILLING CASTRO is a gripping political…",
+      "tags": [
+        "Drama"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/be/2c/19/be2c1969-e869-69ad-100d-3a4d68f66c91/KillingCastro_iTunesStore_Movies_Cvr.png/300x450bb.png"
+    },
+    {
+      "title": "Shetland",
+      "year": 2013,
+      "kind": "TV series",
+      "cast": "BBC One",
+      "why": "7.9/10 on TVmaze · Drama / Crime · ~60 min",
+      "tags": [
+        "Drama",
+        "Crime"
+      ],
+      "img": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1627908.jpg"
+    },
+    {
+      "title": "The Hunger Games: The Ballad of Songbirds and Snakes",
+      "year": 2023,
+      "kind": "Movie",
+      "cast": "",
+      "why": "In this prequel to The Hunger Games, a young Coriolanus (Tom Blyth) is the last hope for the once-proud Snow family that has fallen from grace in a…",
+      "tags": [
+        "Action & Adventure"
+      ],
+      "img": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/5e/05/a9/5e05a98f-1a69-cb03-38d7-30560cb5d566/THG_BSS_iTunes_Transactional-Movies-Cover.png/300x450bb.png"
     }
   ]
 }
